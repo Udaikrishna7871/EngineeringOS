@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 
 class DashboardSidebar extends StatelessWidget {
   const DashboardSidebar({super.key});
 
   static const _items = <_SidebarItem>[
-    _SidebarItem(Icons.home_rounded, 'Workspace'),
-    _SidebarItem(Icons.smart_toy_rounded, 'AI Engineer'),
+    _SidebarItem(LucideIcons.house, 'Workspace'),
+    _SidebarItem(LucideIcons.bot, 'AI Engineer'),
     _SidebarItem(Icons.calculate_rounded, 'Calculators'),
     _SidebarItem(Icons.menu_book_rounded, 'Formula Book'),
     _SidebarItem(Icons.monitor_heart_rounded, 'Simulation Lab'),

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "800823947859",
+    "project_id": "engineeringos-3c690",
+    "storage_bucket": "engineeringos-3c690.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800823947859:android:7d938d524e5b65cb9f4ca6",
+        "android_client_info": {
+          "package_name": "com.engineering_os"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzthofBVSJESdbk9nOYaMSquTVt7WMFH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
