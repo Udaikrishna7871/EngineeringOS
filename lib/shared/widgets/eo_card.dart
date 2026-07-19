@@ -44,12 +44,12 @@ class _EOCardState extends State<EOCard> {
                 ],
               ),
               border: Border.all(
-                color: const Color(0xFF00D4FF).withOpacity(0.15),
+                color: const Color(0xFF00D4FF).withValues(alpha: 0.15),
                 width: 1,
               ),
               boxShadow: [
                 BoxShadow(
-                  color: const Color(0xFF00D4FF).withOpacity(0.08),
+                  color: const Color(0xFF00D4FF).withValues(alpha: 0.08),
                   blurRadius: 20,
                   spreadRadius: 1,
                 ),

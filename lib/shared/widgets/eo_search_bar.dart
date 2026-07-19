@@ -19,7 +19,7 @@ class EOSearchBar extends StatelessWidget {
           color: const Color(0xFF182436),
           borderRadius: BorderRadius.circular(18),
           border: Border.all(
-            color: const Color(0xFF00D4FF).withOpacity(0.15),
+            color: const Color(0xFF00D4FF).withValues(alpha: 0.15),
           ),
         ),
         child: const Row(

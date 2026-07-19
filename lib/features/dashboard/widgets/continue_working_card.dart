@@ -23,7 +23,7 @@ class ContinueWorkingCard extends StatelessWidget {
         ),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF00D4FF).withOpacity(.06),
+            color: const Color(0xFF00D4FF).withValues(alpha: 0.06),
             blurRadius: 24,
           ),
         ],

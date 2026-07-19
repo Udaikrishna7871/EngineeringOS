@@ -48,13 +48,13 @@ class QuickActionsGrid extends StatelessWidget {
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
                     colors: [
-                      action.color.withOpacity(0.18),
+                      action.color.withValues(alpha: 0.18),
                       const Color(0xFF101A2A),
                       const Color(0xFF0A1320),
                     ],
                   ),
                   border: Border.all(
-                    color: action.color.withOpacity(0.40),
+                    color: action.color.withValues(alpha: 0.40),
                   ),
                 ),
                 child: Column(
@@ -89,7 +89,7 @@ class QuickActionsGrid extends StatelessWidget {
                       child: CircleAvatar(
                         radius: 18,
                         backgroundColor:
-                            action.color.withOpacity(0.15),
+                            action.color.withValues(alpha: 0.15),
                         child: Icon(
                           Icons.arrow_forward_rounded,
                           color: action.color,

@@ -123,8 +123,8 @@ class _ActivityTileState extends State<_ActivityTile> {
           borderRadius: BorderRadius.circular(15),
           border: Border.all(
             color: _hovered
-                ? activity.color.withOpacity(0.35)
-                : Colors.white.withOpacity(0.06),
+                ? activity.color.withValues(alpha: 0.35)
+                : Colors.white.withValues(alpha: 0.06),
           ),
         ),
         child: Row(
@@ -133,7 +133,7 @@ class _ActivityTileState extends State<_ActivityTile> {
               width: 42,
               height: 42,
               decoration: BoxDecoration(
-                color: activity.color.withOpacity(0.14),
+                color: activity.color.withValues(alpha: 0.14),
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Icon(

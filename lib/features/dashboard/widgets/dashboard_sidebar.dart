@@ -70,7 +70,7 @@ class DashboardSidebar extends StatelessWidget {
               child: ListView.separated(
                 padding: const EdgeInsets.symmetric(horizontal: 12),
                 itemCount: _items.length,
-                separatorBuilder: (_, __) => const SizedBox(height: 6),
+                separatorBuilder: (_, _) => const SizedBox(height: 6),
                 itemBuilder: (context, index) {
                   return _SidebarButton(
                     item: _items[index],
@@ -191,7 +191,7 @@ class _LogoMark extends StatelessWidget {
         ),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF00D4FF).withOpacity(.28),
+            color: const Color(0xFF00D4FF).withValues(alpha: 0.28),
             blurRadius: 18,
           ),
         ],
@@ -222,7 +222,7 @@ class _UpgradeCard extends StatelessWidget {
           ],
         ),
         border: Border.all(
-          color: const Color(0xFF7C4DFF).withOpacity(.45),
+          color: const Color(0xFF7C4DFF).withValues(alpha: 0.45),
         ),
       ),
       child: Column(

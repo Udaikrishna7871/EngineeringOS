@@ -105,7 +105,7 @@ class DashboardHeader extends StatelessWidget {
             ),
             boxShadow: [
               BoxShadow(
-                color: const Color(0xFF00D4FF).withOpacity(.25),
+                color: const Color(0xFF00D4FF).withValues(alpha: 0.25),
                 blurRadius: 18,
               ),
             ],

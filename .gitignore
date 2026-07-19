@@ -18,9 +18,7 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
+# VS Code
 #.vscode/
 
 # Flutter/Dart/Pub related
@@ -43,3 +41,29 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# =============================================
+# SECRETS & CREDENTIALS — never commit these
+# =============================================
+
+# Firebase service account (server-side private key)
+**/service-account*.json
+**/serviceAccountKey.json
+**/firebase-adminsdk*.json
+
+# Android signing
+/android/key.properties
+/android/app/*.jks
+/android/app/*.keystore
+
+# Environment files
+.env
+.env.*
+*.env
+
+# iOS credentials
+/ios/Runner/GoogleService-Info.plist
+
+# NOTE: google-services.json is intentionally tracked for CI/CD.
+# It contains no private keys — it is a Firebase client config only.
+# If this repo is open-sourced, move it to a CI secret instead.

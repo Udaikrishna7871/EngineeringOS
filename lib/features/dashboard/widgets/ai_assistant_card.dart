@@ -70,13 +70,13 @@ class _AIAssistantCardState extends State<AIAssistantCard> {
             ),
             border: Border.all(
               color: _hovered
-                  ? const Color(0xFF00D4FF).withOpacity(0.45)
+                  ? const Color(0xFF00D4FF).withValues(alpha: 0.45)
                   : const Color(0xFF1C3A57),
             ),
             boxShadow: [
               BoxShadow(
-                color: const Color(0xFF00D4FF).withOpacity(
-                  _hovered ? 0.18 : 0.07,
+                color: const Color(0xFF00D4FF).withValues(
+                  alpha: _hovered ? 0.18 : 0.07,
                 ),
                 blurRadius: _hovered ? 30 : 20,
               ),
@@ -129,7 +129,7 @@ class _AIAssistantCardState extends State<AIAssistantCard> {
                         boxShadow: [
                           BoxShadow(
                             color: const Color(0xFF00D4FF)
-                                .withOpacity(0.30),
+                                .withValues(alpha: 0.30),
                             blurRadius: 28,
                           ),
                         ],

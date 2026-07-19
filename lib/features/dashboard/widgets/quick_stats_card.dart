@@ -80,7 +80,7 @@ class QuickStatsCard extends StatelessWidget {
                   color: const Color(0xFF0A1422),
                   borderRadius: BorderRadius.circular(14),
                   border: Border.all(
-                    color: item.color.withOpacity(0.20),
+                    color: item.color.withValues(alpha: 0.20),
                   ),
                 ),
                 child: Column(
@@ -90,7 +90,7 @@ class QuickStatsCard extends StatelessWidget {
                       width: 36,
                       height: 36,
                       decoration: BoxDecoration(
-                        color: item.color.withOpacity(0.12),
+                        color: item.color.withValues(alpha: 0.12),
                         borderRadius: BorderRadius.circular(10),
                       ),
                       child: Icon(

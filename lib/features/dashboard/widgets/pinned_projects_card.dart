@@ -117,8 +117,8 @@ class _PinnedProjectTileState extends State<_PinnedProjectTile> {
           borderRadius: BorderRadius.circular(15),
           border: Border.all(
             color: _hovered
-                ? project.color.withOpacity(0.35)
-                : Colors.white.withOpacity(0.06),
+                ? project.color.withValues(alpha: 0.35)
+                : Colors.white.withValues(alpha: 0.06),
           ),
         ),
         child: Row(
@@ -127,7 +127,7 @@ class _PinnedProjectTileState extends State<_PinnedProjectTile> {
               width: 44,
               height: 44,
               decoration: BoxDecoration(
-                color: project.color.withOpacity(0.14),
+                color: project.color.withValues(alpha: 0.14),
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Icon(
